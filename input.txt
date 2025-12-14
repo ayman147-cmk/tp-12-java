@@ -1,0 +1,4 @@
+Bonjour
+Bienvenue dans le TP Java
+Lecture de fichiers
+Fin du fichier

@@ -1,0 +1,5 @@
+Bonjour
+Bienvenue dans le TP Java
+Lecture de fichiers
+Fin du fichier
+Nombre total de lignes copiées : 4
